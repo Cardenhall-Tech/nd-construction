@@ -74,3 +74,26 @@ p{margin:0 0 1em}
 :focus-visible{outline:3px solid #f0b8bf;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+/* v2 additions */
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:100;font-weight:700}
+.skip:focus{left:8px;top:8px}
+.header-inner{flex-wrap:wrap}
+.nav{display:flex;order:3;flex-basis:100%;flex-wrap:wrap;gap:2px 16px;margin-left:0;padding:0 0 6px}
+.nav a{padding:6px 0;min-height:32px}
+.nav a[aria-current="page"]{color:var(--red);border-bottom:2px solid var(--red)}
+@media(min-width:860px){.nav{order:1;flex-basis:auto;margin-left:auto;gap:22px;padding:0}.btn-header{margin-left:0;order:2}}
+[id]{scroll-margin-top:110px}
+.hero-sub{padding:44px 0 36px}
+.hero-sub h1{font-size:clamp(1.8rem,5vw,2.8rem);max-width:46rem}
+.prose{max-width:46rem}
+.prose h2{margin-top:1.6em;font-size:clamp(1.3rem,3vw,1.6rem)}
+.prose h2:first-child{margin-top:0}
+.list{padding-left:1.2em;margin:0 0 1em}
+.list li{margin-bottom:.6em}
+.panel .more{margin-top:.8em}
+.footer-links{line-height:1.9}
+.site-footer a{padding:2px 0}
+.hero h1{max-width:46rem}
+.site-footer .small{color:#aeb6c2}
+@media(max-width:520px){.brand img{width:120px}.btn-header{padding:8px 10px;font-size:.82rem;min-height:44px}.nav a{font-size:.88rem}}
