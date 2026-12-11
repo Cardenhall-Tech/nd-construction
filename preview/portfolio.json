@@ -38,9 +38,25 @@
   {
    "id": "remodeling-01",
    "category": "remodeling",
-   "caption": "Kitchen remodel",
+   "caption": "Living room remodel",
    "image": {
     "base": "assets/work/remodeling-01",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 1200,
+    "alt": "Open living room with new wood-look plank flooring and a slate-tiled fireplace"
+   }
+  },
+  {
+   "id": "remodeling-02",
+   "category": "remodeling",
+   "caption": "Kitchen remodel",
+   "image": {
+    "base": "assets/work/remodeling-02",
     "sizes": [
      600,
      1200
@@ -52,146 +68,138 @@
    "wide": true
   },
   {
-   "id": "carpentry-02",
-   "category": "carpentry",
-   "caption": "Diagonal accent wall",
-   "image": {
-    "base": "assets/work/carpentry-02",
-    "sizes": [
-     600,
-     1200
-    ],
-    "w": 1200,
-    "h": 1500,
-    "alt": "White diagonal trim accent wall beside an interior door"
-   }
-  },
-  {
-   "id": "carpentry-03",
-   "category": "carpentry",
-   "caption": "Staircase carpentry",
-   "image": {
-    "base": "assets/work/carpentry-03",
-    "sizes": [
-     600,
-     1200
-    ],
-    "w": 1200,
-    "h": 1499,
-    "alt": "Staircase with white risers, dark treads and wood railing"
-   }
-  },
-  {
-   "id": "flooring-04",
-   "category": "flooring",
-   "caption": "Flooring installation",
-   "image": {
-    "base": "assets/work/flooring-04",
-    "sizes": [
-     600,
-     1200
-    ],
-    "w": 1200,
-    "h": 1500,
-    "alt": "Living room with new wood-look plank flooring"
-   }
-  },
-  {
-   "id": "remodeling-05",
+   "id": "remodeling-03",
    "category": "remodeling",
    "caption": "Kitchen remodel",
    "image": {
-    "base": "assets/work/remodeling-05",
+    "base": "assets/work/remodeling-03",
     "sizes": [
      600,
      1200
     ],
     "w": 1200,
-    "h": 511,
-    "alt": "Kitchen with white shaker cabinets, white countertops and herringbone backsplash"
+    "h": 672,
+    "alt": "Kitchen with white cabinets, granite counters and stainless appliances"
    },
    "wide": true,
    "before": {
-    "base": "assets/work/remodeling-05-before",
+    "base": "assets/work/remodeling-03-before",
     "sizes": [
-     600,
-     1200
+     600
     ],
-    "w": 1200,
-    "h": 526,
-    "alt": "Kitchen with white shaker cabinets, white countertops and herringbone backsplash (before)"
+    "w": 600,
+    "h": 336,
+    "alt": "Kitchen with white cabinets, granite counters and stainless appliances (before)"
    },
    "after": {
-    "base": "assets/work/remodeling-05",
+    "base": "assets/work/remodeling-03",
     "sizes": [
      600,
      1200
     ],
     "w": 1200,
-    "h": 511,
-    "alt": "Kitchen with white shaker cabinets, white countertops and herringbone backsplash"
+    "h": 672,
+    "alt": "Kitchen with white cabinets, granite counters and stainless appliances"
+   }
+  },
+  {
+   "id": "remodeling-04",
+   "category": "remodeling",
+   "caption": "Bathroom remodel",
+   "image": {
+    "base": "assets/work/remodeling-04",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 1200,
+    "alt": "Bathroom with wood double vanity, vessel sinks and arched mirrors"
+   }
+  },
+  {
+   "id": "carpentry-05",
+   "category": "carpentry",
+   "caption": "Barn doors",
+   "image": {
+    "base": "assets/work/carpentry-05",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 2133,
+    "alt": "White double barn doors on a black sliding track"
    }
   },
   {
    "id": "remodeling-06",
    "category": "remodeling",
-   "caption": "Walk-in shower remodel",
+   "caption": "Bathroom tile and vanity",
    "image": {
     "base": "assets/work/remodeling-06",
     "sizes": [
      600,
-     1200
+     1200,
+     1600
     ],
-    "w": 1200,
-    "h": 1600,
-    "alt": "Walk-in tiled shower with niche, bench and matte black fixtures"
-   }
-  },
-  {
-   "id": "carpentry-07",
-   "category": "carpentry",
-   "caption": "Custom closet built-ins",
-   "image": {
-    "base": "assets/work/carpentry-07",
-    "sizes": [
-     600,
-     1200
-    ],
-    "w": 1200,
+    "w": 1600,
     "h": 1200,
-    "alt": "Walk-in closet with white built-in shelving and hanging sections"
+    "alt": "Bathroom with blue wood-look tile accent wall, double vanity and glass shower"
    }
   },
   {
-   "id": "remodeling-08",
+   "id": "remodeling-07",
    "category": "remodeling",
    "caption": "Fireplace surround",
    "image": {
-    "base": "assets/work/remodeling-08",
+    "base": "assets/work/remodeling-07",
     "sizes": [
-     600
+     600,
+     1200,
+     1600
     ],
-    "w": 600,
-    "h": 1080,
+    "w": 1600,
+    "h": 2133,
     "alt": "Stacked stone fireplace surround with dark wood mantel"
    },
    "before": {
-    "base": "assets/work/remodeling-08-before",
+    "base": "assets/work/remodeling-07-before",
     "sizes": [
      600
     ],
     "w": 600,
-    "h": 1363,
+    "h": 800,
     "alt": "Stacked stone fireplace surround with dark wood mantel (before)"
    },
    "after": {
-    "base": "assets/work/remodeling-08",
+    "base": "assets/work/remodeling-07",
     "sizes": [
-     600
+     600,
+     1200,
+     1600
     ],
-    "w": 600,
-    "h": 1080,
+    "w": 1600,
+    "h": 2133,
     "alt": "Stacked stone fireplace surround with dark wood mantel"
+   }
+  },
+  {
+   "id": "carpentry-08",
+   "category": "carpentry",
+   "caption": "Geometric accent wall",
+   "image": {
+    "base": "assets/work/carpentry-08",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 2133,
+    "alt": "Wall with geometric wood-trim accent pattern beside an interior door"
    }
   },
   {
@@ -206,15 +214,146 @@
     ],
     "w": 1200,
     "h": 1500,
-    "alt": "Open room with new plank flooring and chandelier"
+    "alt": "Living room with new wood-look plank flooring and chandelier"
    }
   },
   {
    "id": "remodeling-10",
    "category": "remodeling",
-   "caption": "Kitchen remodel",
+   "caption": "Bathroom remodel",
    "image": {
     "base": "assets/work/remodeling-10",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 2133,
+    "alt": "Bathroom with freestanding tub, glass walk-in shower and wood vanity"
+   }
+  },
+  {
+   "id": "remodeling-11",
+   "category": "remodeling",
+   "caption": "Bathroom remodel",
+   "image": {
+    "base": "assets/work/remodeling-11",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 895,
+    "alt": "Bathroom with glass shower, white vanity and wood-look tile floor"
+   },
+   "wide": true,
+   "before": {
+    "base": "assets/work/remodeling-11-before",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 895,
+    "alt": "Bathroom with glass shower, white vanity and wood-look tile floor (before)"
+   },
+   "after": {
+    "base": "assets/work/remodeling-11",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 895,
+    "alt": "Bathroom with glass shower, white vanity and wood-look tile floor"
+   }
+  },
+  {
+   "id": "carpentry-12",
+   "category": "carpentry",
+   "caption": "Diagonal accent wall",
+   "image": {
+    "base": "assets/work/carpentry-12",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1500,
+    "alt": "White diagonal trim accent wall beside an interior door"
+   }
+  },
+  {
+   "id": "carpentry-13",
+   "category": "carpentry",
+   "caption": "Staircase carpentry",
+   "image": {
+    "base": "assets/work/carpentry-13",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1499,
+    "alt": "Staircase with white risers, dark treads and wood railing"
+   }
+  },
+  {
+   "id": "remodeling-14",
+   "category": "remodeling",
+   "caption": "Shower remodel",
+   "image": {
+    "base": "assets/work/remodeling-14",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 791,
+    "alt": "Walk-in tiled shower with glass sliding door, bench and niche"
+   },
+   "before": {
+    "base": "assets/work/remodeling-14-before",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 791,
+    "alt": "Walk-in tiled shower with glass sliding door, bench and niche (before)"
+   },
+   "after": {
+    "base": "assets/work/remodeling-14",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 791,
+    "alt": "Walk-in tiled shower with glass sliding door, bench and niche"
+   }
+  },
+  {
+   "id": "carpentry-15",
+   "category": "carpentry",
+   "caption": "Walk-in closet build-out",
+   "image": {
+    "base": "assets/work/carpentry-15",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 1033,
+    "alt": "Walk-in closet before and after: unfinished walls transformed into white built-in shelving with dark tile floor"
+   }
+  },
+  {
+   "id": "remodeling-16",
+   "category": "remodeling",
+   "caption": "Kitchen remodel",
+   "image": {
+    "base": "assets/work/remodeling-16",
     "sizes": [
      600,
      1200
@@ -225,46 +364,270 @@
    }
   },
   {
-   "id": "carpentry-11",
-   "category": "carpentry",
-   "caption": "Wall paneling",
+   "id": "remodeling-17",
+   "category": "remodeling",
+   "caption": "Vanity and mirror",
    "image": {
-    "base": "assets/work/carpentry-11",
+    "base": "assets/work/remodeling-17",
     "sizes": [
      600,
-     1200
+     1200,
+     1600
     ],
-    "w": 1200,
-    "h": 711,
-    "alt": "Living room wall with painted box-grid trim paneling and mounted TV"
-   },
-   "before": {
-    "base": "assets/work/carpentry-11-before",
-    "sizes": [
-     600,
-     1200
-    ],
-    "w": 1200,
-    "h": 484,
-    "alt": "Living room wall with painted box-grid trim paneling and mounted TV (before)"
-   },
-   "after": {
-    "base": "assets/work/carpentry-11",
-    "sizes": [
-     600,
-     1200
-    ],
-    "w": 1200,
-    "h": 711,
-    "alt": "Living room wall with painted box-grid trim paneling and mounted TV"
+    "w": 1600,
+    "h": 2133,
+    "alt": "Wood vanity with vessel sink and arched mirror"
    }
   },
   {
-   "id": "remodeling-12",
+   "id": "carpentry-18",
+   "category": "carpentry",
+   "caption": "Wall paneling",
+   "image": {
+    "base": "assets/work/carpentry-18",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 713,
+    "alt": "Wall with painted box-grid trim paneling and mounted TV"
+   },
+   "wide": true,
+   "before": {
+    "base": "assets/work/carpentry-18-before",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 357,
+    "alt": "Wall with painted box-grid trim paneling and mounted TV (before)"
+   },
+   "after": {
+    "base": "assets/work/carpentry-18",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 713,
+    "alt": "Wall with painted box-grid trim paneling and mounted TV"
+   }
+  },
+  {
+   "id": "flooring-19",
+   "category": "flooring",
+   "caption": "Flooring installation",
+   "image": {
+    "base": "assets/work/flooring-19",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1600,
+    "alt": "Hallway with new dark plank flooring under an arched opening"
+   }
+  },
+  {
+   "id": "remodeling-20",
+   "category": "remodeling",
+   "caption": "Bathroom remodel",
+   "image": {
+    "base": "assets/work/remodeling-20",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 2133,
+    "alt": "Bathroom with freestanding tub and glass walk-in shower"
+   }
+  },
+  {
+   "id": "remodeling-21",
+   "category": "remodeling",
+   "caption": "Shower remodel",
+   "image": {
+    "base": "assets/work/remodeling-21",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 2006,
+    "alt": "Walk-in shower with wood-look tile walls, pebble floor and glass panel"
+   },
+   "before": {
+    "base": "assets/work/remodeling-21-before",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 1003,
+    "alt": "Walk-in shower with wood-look tile walls, pebble floor and glass panel (before)"
+   },
+   "after": {
+    "base": "assets/work/remodeling-21",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 2006,
+    "alt": "Walk-in shower with wood-look tile walls, pebble floor and glass panel"
+   }
+  },
+  {
+   "id": "carpentry-22",
+   "category": "carpentry",
+   "caption": "Custom closet built-ins",
+   "image": {
+    "base": "assets/work/carpentry-22",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1200,
+    "alt": "Walk-in closet with white built-in shelving and hanging sections"
+   }
+  },
+  {
+   "id": "carpentry-23",
+   "category": "carpentry",
+   "caption": "Staircase and railing",
+   "image": {
+    "base": "assets/work/carpentry-23",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1499,
+    "alt": "Staircase with white railing and painted steps in a two-story entry"
+   }
+  },
+  {
+   "id": "remodeling-24",
+   "category": "remodeling",
+   "caption": "Bathroom vanity remodel",
+   "image": {
+    "base": "assets/work/remodeling-24",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 778,
+    "alt": "Double vanity with gray cabinets, white countertop and LED-lit mirror"
+   },
+   "wide": true,
+   "before": {
+    "base": "assets/work/remodeling-24-before",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 389,
+    "alt": "Double vanity with gray cabinets, white countertop and LED-lit mirror (before)"
+   },
+   "after": {
+    "base": "assets/work/remodeling-24",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 778,
+    "alt": "Double vanity with gray cabinets, white countertop and LED-lit mirror"
+   }
+  },
+  {
+   "id": "flooring-25",
+   "category": "flooring",
+   "caption": "Flooring installation",
+   "image": {
+    "base": "assets/work/flooring-25",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 2133,
+    "alt": "Hallway with new gray wood-look plank flooring"
+   }
+  },
+  {
+   "id": "remodeling-26",
+   "category": "remodeling",
+   "caption": "Walk-in shower remodel",
+   "image": {
+    "base": "assets/work/remodeling-26",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1600,
+    "alt": "Walk-in tiled shower with niche, bench and matte black fixtures"
+   }
+  },
+  {
+   "id": "remodeling-27",
+   "category": "remodeling",
+   "caption": "Fireplace and TV wall",
+   "image": {
+    "base": "assets/work/remodeling-27",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 1018,
+    "alt": "Living room with dark accent wall, linear fireplace and mounted TV"
+   },
+   "before": {
+    "base": "assets/work/remodeling-27-before",
+    "sizes": [
+     600
+    ],
+    "w": 590,
+    "h": 1001,
+    "alt": "Living room with dark accent wall, linear fireplace and mounted TV (before)"
+   },
+   "after": {
+    "base": "assets/work/remodeling-27",
+    "sizes": [
+     600
+    ],
+    "w": 600,
+    "h": 1018,
+    "alt": "Living room with dark accent wall, linear fireplace and mounted TV"
+   }
+  },
+  {
+   "id": "flooring-28",
+   "category": "flooring",
+   "caption": "Flooring installation",
+   "image": {
+    "base": "assets/work/flooring-28",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1200,
+    "alt": "Room with vertical wood accent wall and new plank flooring"
+   }
+  },
+  {
+   "id": "remodeling-29",
    "category": "remodeling",
    "caption": "Tile shower",
    "image": {
-    "base": "assets/work/remodeling-12",
+    "base": "assets/work/remodeling-29",
     "sizes": [
      600,
      1200
@@ -275,11 +638,47 @@
    }
   },
   {
-   "id": "remodeling-13",
+   "id": "repairs-30",
+   "category": "repairs",
+   "caption": "Water damage repair",
+   "image": {
+    "base": "assets/work/repairs-30",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 599,
+    "alt": "Finished bathroom wall with tile surround after water damage repair"
+   },
+   "wide": true,
+   "before": {
+    "base": "assets/work/repairs-30-before",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 599,
+    "alt": "Finished bathroom wall with tile surround after water damage repair (before)"
+   },
+   "after": {
+    "base": "assets/work/repairs-30",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 599,
+    "alt": "Finished bathroom wall with tile surround after water damage repair"
+   }
+  },
+  {
+   "id": "remodeling-31",
    "category": "remodeling",
    "caption": "Living room accent wall",
    "image": {
-    "base": "assets/work/remodeling-13",
+    "base": "assets/work/remodeling-31",
     "sizes": [
      600,
      1200
@@ -290,11 +689,26 @@
    }
   },
   {
-   "id": "carpentry-14",
+   "id": "remodeling-32",
+   "category": "remodeling",
+   "caption": "Tile shower",
+   "image": {
+    "base": "assets/work/remodeling-32",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1500,
+    "alt": "Walk-in shower with marble-look tile and matte black fixtures"
+   }
+  },
+  {
+   "id": "carpentry-33",
    "category": "carpentry",
    "caption": "Closet built-ins",
    "image": {
-    "base": "assets/work/carpentry-14",
+    "base": "assets/work/carpentry-33",
     "sizes": [
      600,
      1200
@@ -305,62 +719,160 @@
    }
   },
   {
-   "id": "remodeling-15",
-   "category": "remodeling",
-   "caption": "Kitchen and flooring",
+   "id": "repairs-34",
+   "category": "repairs",
+   "caption": "Subfloor repair",
    "image": {
-    "base": "assets/work/remodeling-15",
+    "base": "assets/work/repairs-34",
     "sizes": [
      600,
      1200
     ],
     "w": 1200,
-    "h": 1500,
+    "h": 548,
+    "alt": "Room with repaired subfloor and framing after floor damage"
+   },
+   "before": {
+    "base": "assets/work/repairs-34-before",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 548,
+    "alt": "Room with repaired subfloor and framing after floor damage (before)"
+   },
+   "after": {
+    "base": "assets/work/repairs-34",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 548,
+    "alt": "Room with repaired subfloor and framing after floor damage"
+   }
+  },
+  {
+   "id": "remodeling-35",
+   "category": "remodeling",
+   "caption": "Kitchen and flooring",
+   "image": {
+    "base": "assets/work/remodeling-35",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 1600,
     "alt": "Open kitchen with white cabinets and new plank flooring"
    }
   },
   {
-   "id": "remodeling-16",
+   "id": "remodeling-36",
    "category": "remodeling",
    "caption": "Bathroom remodel",
    "image": {
-    "base": "assets/work/remodeling-16",
+    "base": "assets/work/remodeling-36",
     "sizes": [
      600,
      1200
     ],
     "w": 1200,
-    "h": 1200,
-    "alt": "Double vanity with round mirrors and wood-look tile accent wall"
-   }
-  },
-  {
-   "id": "carpentry-17",
-   "category": "carpentry",
-   "caption": "Slat accent wall",
-   "image": {
-    "base": "assets/work/carpentry-17",
+    "h": 635,
+    "alt": "Bathroom with freestanding tub, glass shower and granite vanity"
+   },
+   "wide": true,
+   "before": {
+    "base": "assets/work/remodeling-36-before",
     "sizes": [
      600,
      1200
     ],
     "w": 1200,
-    "h": 1167,
-    "alt": "Living room with vertical slat accent wall in gray"
+    "h": 635,
+    "alt": "Bathroom with freestanding tub, glass shower and granite vanity (before)"
+   },
+   "after": {
+    "base": "assets/work/remodeling-36",
+    "sizes": [
+     600,
+     1200
+    ],
+    "w": 1200,
+    "h": 635,
+    "alt": "Bathroom with freestanding tub, glass shower and granite vanity"
    }
   },
   {
-   "id": "flooring-18",
+   "id": "flooring-37",
    "category": "flooring",
    "caption": "Flooring installation",
    "image": {
-    "base": "assets/work/flooring-18",
+    "base": "assets/work/flooring-37",
     "sizes": [
-     600
+     600,
+     1200,
+     1600
     ],
-    "w": 600,
-    "h": 600,
-    "alt": "Empty room with new wood-look plank flooring"
+    "w": 1600,
+    "h": 2133,
+    "alt": "Room with new dark plank flooring and a corner desk"
+   }
+  },
+  {
+   "id": "repairs-38",
+   "category": "repairs",
+   "caption": "Block wall repair",
+   "image": {
+    "base": "assets/work/repairs-38",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 800,
+    "alt": "Repaired concrete block wall with fresh stucco finish"
+   },
+   "wide": true,
+   "before": {
+    "base": "assets/work/repairs-38-before",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 800,
+    "alt": "Repaired concrete block wall with fresh stucco finish (before)"
+   },
+   "after": {
+    "base": "assets/work/repairs-38",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 800,
+    "alt": "Repaired concrete block wall with fresh stucco finish"
+   }
+  },
+  {
+   "id": "remodeling-39",
+   "category": "remodeling",
+   "caption": "Dining room and staircase",
+   "image": {
+    "base": "assets/work/remodeling-39",
+    "sizes": [
+     600,
+     1200,
+     1600
+    ],
+    "w": 1600,
+    "h": 1200,
+    "alt": "Dining room with chandelier, shuttered windows and staircase"
    }
   }
  ]
